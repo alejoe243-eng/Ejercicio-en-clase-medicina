@@ -1,0 +1,3 @@
+P23;Paracetamol Forte;BAYER;50;0.35
+A10;Acetaminofen;GENFAR;30;0.25
+I05;Ibuprofeno 400mg;MK;40;0.50
