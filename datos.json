@@ -1,0 +1,17 @@
+[
+  {
+    "codigo": "A001",
+    "nombre": "Paracetamol",
+    "laboratorio": "BAYER"
+  },
+  {
+    "codigo": "B002",
+    "nombre": "Acetaminofen",
+    "laboratorio": "MK"
+  },
+  {
+    "codigo": "GF23",
+    "nombre": "Ibuprofeno",
+    "laboratorio": "GENFAR"
+  }
+]
